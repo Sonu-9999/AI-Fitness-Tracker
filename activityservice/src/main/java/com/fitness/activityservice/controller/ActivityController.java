@@ -21,10 +21,18 @@ public class ActivityController {
     {
         return ResponseEntity.ok(activityservice.trackActivity(request));
     }
+    //fetch activity by userId
     @GetMapping
     //one user can have many activity logs return all of them in a list
     public ResponseEntity<List<ActivityResponse>> getUserActivities(@RequestHeader("X-User-ID")String userId)
     {
         return ResponseEntity.ok(activityservice.getUserActivities(userId));
+    }
+    //get activity by unique id
+    @GetMapping("/{activityId}")
+    //one user can have many activity logs return all of them in a list
+    public ResponseEntity <ActivityResponse> getActivity(@PathVariable String activityId)
+    {
+        return ResponseEntity.ok(activityservice.getActivitybyId(activityId));
     }
 }

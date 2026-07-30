@@ -51,4 +51,10 @@ public class ActivityService {
         return activities.stream().map(this::mapToResponse)
                 .collect(Collectors.toList());
     }
+
+    public ActivityResponse getActivitybyId(String activityId) {
+        return activityRepository.findById(activityId)
+                .map(this::mapToResponse)
+                .orElseThrow(()-> new RuntimeException("Activity not found with id"+ activityId));
+    }
 }

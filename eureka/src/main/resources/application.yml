@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: eureka
+
+server:
+  port: 8761
+
+eureka:
+  client:
+    register-with-eureka: false #we do not want eureka server to register with itself
+    fetch-registry: false #does not fetch other instances
