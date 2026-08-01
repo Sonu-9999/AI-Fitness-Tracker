@@ -5,9 +5,11 @@ import com.fitness.userservice.dto.UserResponse;
 import com.fitness.userservice.repository.UserRepository;
 import jakarta.validation.Valid;
 import com.fitness.userservice.model.User;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+@Slf4j
 @Service
 public class UserService {
     @Autowired
@@ -49,5 +51,10 @@ public class UserService {
         return userResponse;
 
 
+    }
+
+    public Boolean existByUserId(String userId) {
+        log.info("Calling User Validation API for userId: {}" ,userId);
+        return repository.existsById(userId);
     }
 }
