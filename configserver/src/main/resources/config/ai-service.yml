@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: ai-service
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+  mongodb:
+    uri: mongodb://localhost:27017/fitnessrecommendations
+    database: fitnessrecommendations
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+
+server:
+  port: 8081
+
+
+rabbitmq:
+  exchange:
+    name: fitness.exchange  #rabbitmq makes use of exchange to communicate
+  queue:
+    name: activity.queue  #name of queue where messages stored
+  routing:  #how messages are routed
+    key: activity.tracking
+
+gemini:
+  api:
+    url: ${GEMINI_API_URL}
+    key: ${GEMINI_API_KEY}
