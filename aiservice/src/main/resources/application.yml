@@ -28,3 +28,8 @@ rabbitmq:
     name: activity.queue  #name of queue where messages stored
   routing:  #how messages are routed
     key: activity.tracking
+
+gemini:
+  api:
+    url: ${GEMINI_API_URL}
+    key: ${GEMINI_API_KEY}
