@@ -22,6 +22,7 @@ public class RecommendationController {
     @GetMapping("/user/{userId}")
     public ResponseEntity<List<Recommendation>> getUserRecommendation(@PathVariable String userId)
     {
+        System.out.println("RecommendationController HIT");
         return ResponseEntity.ok(recommendationService.getUserRecommendation(userId));
     }
     //get recommendation for a particular activity

@@ -21,8 +21,7 @@ public class GeminiService {
 
     public String getAnswer(String question)
     {
-        System.out.println("URL: " + geminiApiUrl);
-        System.out.println("KEY: " + geminiApiKey);
+
         //structure the request according to what gemini api accepts
         Map<String,Object> requestBody=Map.of(
                 "contents",new Object[] {
