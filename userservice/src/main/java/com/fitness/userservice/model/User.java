@@ -20,7 +20,7 @@ public class User {
 
     @Column(nullable = false)
     private String password;
-
+    private String keycloakId;
     private String firstname;
     private String lastname;
 
