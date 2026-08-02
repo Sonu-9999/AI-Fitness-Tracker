@@ -1,7 +1,6 @@
 package com.fitness.aiservice.service;
 
-import lombok.AllArgsConstructor;
-import lombok.Builder;
+
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import org.springframework.web.reactive.function.client.WebClient;
@@ -19,7 +18,7 @@ public class GeminiService {
     @Value("${GEMINI_API_KEY}")
     private String geminiApiKey;
 
-    
+
     public String getAnswer(String question)
     {
         System.out.println("URL: " + geminiApiUrl);

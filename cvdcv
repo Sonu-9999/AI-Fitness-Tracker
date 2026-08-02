@@ -1,0 +1,59 @@
+[33mcommit a302fa57942cc877f8ca8f7a4231fa423903a330[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Debarghya <debarghyamukherjee60@gmail.com>
+Date:   Sun Aug 2 12:28:23 2026 +0530
+
+    Configured Listener for RabbitMQ
+
+[33mcommit 8469ca5dad287dc5a51bd6115dfe8c20d633fa4a[m
+Author: Debarghya <debarghyamukherjee60@gmail.com>
+Date:   Sun Aug 2 11:57:08 2026 +0530
+
+    configured RabbitMQ. Queue is ready to transfer messages to AI
+
+[33mcommit 169864c6412dee7c374b41b98110417d6b9dfe49[m
+Author: Debarghya <debarghyamukherjee60@gmail.com>
+Date:   Sun Aug 2 01:48:44 2026 +0530
+
+    Added get-api for ai service recommendation
+
+[33mcommit b9ec535caa082c0b0e6e5357c6716e8bd4babb2e[m
+Author: Debarghya <debarghyamukherjee60@gmail.com>
+Date:   Sat Aug 1 15:42:52 2026 +0530
+
+    Activity service checks user service database before registering a activity. Enabled microservice intercommunication
+
+[33mcommit 1b366f5faa0b08b20dd31c2bc55a56c6e0d35786[m
+Author: Debarghya <debarghyamukherjee60@gmail.com>
+Date:   Fri Jul 31 00:23:30 2026 +0530
+
+    Set up eureka server and made user-service  and activity-service as instances
+
+[33mcommit 60299b688fe98992c6c36789537e616a20f0a260[m
+Author: Debarghya <debarghyamukherjee60@gmail.com>
+Date:   Thu Jul 30 22:08:15 2026 +0530
+
+    Added get user details function
+
+[33mcommit 7656e4d11edd94d65139135fa9dbf61d57cb27b8[m
+Author: Debarghya <debarghyamukherjee60@gmail.com>
+Date:   Thu Jul 30 20:47:50 2026 +0530
+
+    Implemented post user activity service
+
+[33mcommit bbc971e762e7bbb12515a4d2a91045d71b41124f[m
+Author: Debarghya <debarghyamukherjee60@gmail.com>
+Date:   Thu Jul 30 17:07:54 2026 +0530
+
+    Register user and get-user details function added
+
+[33mcommit 5cce3aec268e594b09ac9c26c61069f52d3afe29[m
+Author: Debarghya <debarghyamukherjee60@gmail.com>
+Date:   Thu Jul 30 15:57:29 2026 +0530
+
+    Set up DTO
+
+[33mcommit 6334b8a297fbb00c541ed92351e3af2deb720b18[m
+Author: Debarghya <debarghyamukherjee60@gmail.com>
+Date:   Thu Jul 30 15:04:50 2026 +0530
+
+    Database setup
